@@ -1116,32 +1116,6 @@ KUDOS:
       <news>Erweiterter geprüfter Playlist-Katalog, Weihnachten, lokale Icons und tägliche Hintergrundaktualisierung. YouTube-Playlist-Wiedergabe mit explizitem Play-Auftrag.</news>
     </extension>
   </addon>
-  <addon id="plugin.video.nebelkindmusic_glass" name="[B][COLOR skyblue]Nebelkind[/COLOR][COLOR gold] Musik[/COLOR][/B]" version="5.1.1" provider-name="NebelKind">
-    <requires>
-      <import addon="xbmc.python" version="3.0.0" />
-      <import addon="script.module.requests" version="2.31.0" />
-      <import addon="inputstream.adaptive" optional="true" />
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-      <provides>video</provides>
-    </extension>
-    <extension point="xbmc.service" library="service.py" start="login" />
-    <extension point="xbmc.addon.metadata">
-      <summary>YouTube Music Video Playlists</summary>
-      <description>
-            Immer wieder neue Inhalte.
-
-Credits: YouTube-App-Abfrage aus FlimmerBoxYT (TiTanX Lab Team), mit Erlaubnis. yt-dlp (yt-dlp-Projekt, The Unlicense).
-        </description>
-      <platform>all</platform>
-      <assets>
-        <icon>icon.png</icon>
-        <fanart>fanart.jpg</fanart>
-        <screenshot />
-      </assets>
-      <news>5.1.1: Crystal Glass Exit Fix – Beenden und Zurück auf der Startseite schließen das Addon vollständig, ohne automatische Wiederöffnung.</news>
-    </extension>
-  </addon>
   <addon id="plugin.video.sporthdme" name="SportHD" version="0.1.91" provider-name="Bugatsinho">
     <requires>
       <import addon="script.module.dateutil" />
@@ -1327,6 +1301,33 @@ Major Update:
 - Haupt- und Untergruppen, gespeicherte Favoritenliste und letzter Sender.
 - OK öffnet Live-TV im Vollbild; Stop führt zum Guide zurück. Zurück und Beenden getrennt.
 - Optimierte EPG-Cache-Verarbeitung und schnellere Senderlisten.</news>
+    </extension>
+  </addon>
+  <addon id="plugin.video.titanmusicyt" name="[COLOR silver]TiTan[/COLOR] Music [COLOR lime]YT[/COLOR]" version="6.0.1" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+      <import addon="script.module.requests" version="2.31.0" />
+      <import addon="script.module.pil" version="5.1.0" optional="true" />
+      <import addon="inputstream.adaptive" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <summary>Titan Music YT – YouTube Music &amp; Crystal Glass</summary>
+      <description>
+            Musikvideos, Musiksuche, Musikkanäle, Titan Charts mit der Deutschen DJ Playlist (DDP), Empfehlungen, persönliche Sammlungen und TitanVision-Visualisierung in Crystal Glass.
+
+Credits: YouTube-App-Abfrage aus FlimmerBoxYT (TiTanX Lab Team), mit Erlaubnis. yt-dlp (yt-dlp-Projekt, The Unlicense). Chartdaten: Deutsche DJ Playlist, deutsche-dj-playlist.de (Pool Position GmbH); kein offizielles Angebot der DDP.
+        </description>
+      <platform>all</platform>
+      <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+        <screenshot />
+      </assets>
+      <news>6.0.1 – Eigenständiges TiTan Music YT mit neuem Icon und Fanart, Crystal Glass, Fire-TV-Suche und Titan Start Guide.</news>
     </extension>
   </addon>
   <addon id="plugin.video.titansmarttvplus" name="[COLOR orange]TiTan[/COLOR] Smart TV Plus" version="1.6.7" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] Team">
