@@ -2029,7 +2029,7 @@ Version 1.6.6
       </assets>
     </extension>
   </addon>
-  <addon id="script.kodi.airfiles" name="Kodi AirFiles" version="1.0.3" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] Team">
+  <addon id="script.kodi.airfiles" name="Kodi AirFiles" version="1.0.4" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] Team">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
     </requires>
@@ -2039,13 +2039,24 @@ Version 1.6.6
     <extension point="xbmc.addon.metadata">
       <summary lang="en_GB">Your Kodi. Your Files. Anywhere in your WiFi.</summary>
       <summary lang="de_DE">Dein Kodi. Deine Dateien. Überall in deinem WLAN.</summary>
-      <description lang="en_GB">Kodi AirFiles – Multilingual Liquid Glass Edition is a local file manager for Kodi. Unlock AirFiles with your six-digit PIN and connect your smartphone, tablet or computer using a QR code or an IP address with a one-time connection code. HTTPS is enabled by default for new installations, with automatic TLS certificate creation and a SHA-256 fingerprint for verification. Manage Kodi folders directly in your browser with uploads, downloads, ZIP tools, file previews, a code editor, developer tools and backup and restore. German and English localisation and Smart Focus keyboard navigation complement the Liquid Glass interface. Designed for Amazon Fire TV, without root, ADB, additional apps or cloud services.</description>
-      <description lang="de_DE">Kodi AirFiles – Multilingual Liquid Glass Edition ist ein lokaler Dateimanager für Kodi. Entsperre AirFiles mit deiner sechsstelligen PIN und verbinde dein Smartphone, Tablet oder deinen Computer per QR-Code oder IP-Adresse mit einmaligem Verbindungscode. HTTPS ist bei Neuinstallationen standardmäßig aktiviert, mit automatischer TLS-Zertifikatserstellung und SHA-256-Fingerabdruck zur Überprüfung. Verwalte deine Kodi-Verzeichnisse direkt im Browser: mit Uploads, Downloads, ZIP-Werkzeugen, Dateivorschau, Code-Editor, Entwicklerwerkzeugen sowie Sicherung und Wiederherstellung. Die Liquid-Glass-Oberfläche bietet deutsche und englische Sprachunterstützung sowie Smart-Focus-Tastaturnavigation. Entwickelt für Amazon Fire TV, ohne Root, ADB, zusätzliche Apps oder Cloud-Dienste.</description>
+      <description lang="en_GB">Kodi AirFiles – Multilingual Liquid Glass Edition is a local file manager for Kodi. Unlock AirFiles with your six-digit PIN and connect your smartphone, tablet or computer using a QR code or an IP address with a one-time connection code. HTTPS is enabled by default for new installations, with automatic TLS certificate creation and a SHA-256 fingerprint for verification. Optional HTTP, HTTPS and passive FTP/FTPS for desktop clients such as Total Commander can run in parallel. Manage Kodi folders directly in your browser with uploads, downloads, ZIP tools, file previews, a code editor, developer tools and backup and restore. German and English localisation and Smart Focus keyboard navigation complement the Liquid Glass interface. Designed for Amazon Fire TV, without root, ADB, additional apps or cloud services.</description>
+      <description lang="de_DE">Kodi AirFiles – Multilingual Liquid Glass Edition ist ein lokaler Dateimanager für Kodi. Entsperre AirFiles mit deiner sechsstelligen PIN und verbinde dein Smartphone, Tablet oder deinen Computer per QR-Code oder IP-Adresse mit einmaligem Verbindungscode. HTTPS ist bei Neuinstallationen standardmäßig aktiviert, mit automatischer TLS-Zertifikatserstellung und SHA-256-Fingerabdruck zur Überprüfung. Optional lassen sich HTTP, HTTPS und passives FTP/FTPS für Desktop-Clients wie Total Commander parallel betreiben. Verwalte deine Kodi-Verzeichnisse direkt im Browser: mit Uploads, Downloads, ZIP-Werkzeugen, Dateivorschau, Code-Editor, Entwicklerwerkzeugen sowie Sicherung und Wiederherstellung. Die Liquid-Glass-Oberfläche bietet deutsche und englische Sprachunterstützung sowie Smart-Focus-Tastaturnavigation. Entwickelt für Amazon Fire TV, ohne Root, ADB, zusätzliche Apps oder Cloud-Dienste.</description>
       <disclaimer lang="en_GB">AirFiles gives full access to your Kodi data folder. Only use it in trusted local networks.</disclaimer>
       <disclaimer lang="de_DE">AirFiles gewährt vollen Zugriff auf deinen Kodi-Datenordner. Nur in vertrauenswürdigen lokalen Netzwerken verwenden.</disclaimer>
       <platform>all</platform>
       <license>MIT</license>
-      <news>1.0.3 - Multilingual Liquid Glass Edition
+      <news>1.0.4 - Multilingual Liquid Glass Edition
+- Independent HTTP, HTTPS and FTP/explicit FTPS listeners.
+- Compact Liquid Glass protocol selector.
+- Optional TiTan mascot in high-error-correction QR codes.
+- Shared device and transfer management.
+- Centred renew-code button label and icon.
+- Improved TLS certificate reuse, validation and restart diagnostics.
+- Automatic FTP/FTPS port fallback on binding conflicts.
+- Readable session-specific FTP/FTPS passwords.
+- Port conflict notification and persistent actual/configured port indication for HTTP, HTTPS and FTP/FTPS.
+
+1.0.3 - Multilingual Liquid Glass Edition
 - QR code and IP pairing with one-time connection codes.
 - HTTPS enabled by default for new installations.
 - Automatic TLS certificate creation and renewal, with custom certificate support.
