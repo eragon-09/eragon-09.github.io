@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="visualization.titanx.audio" version="6.0.1" name="TiTanX Audio Bridge" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+  <requires>
+    <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
+    <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1"/>
+    <import addon="kodi.binary.instance.visualization" minversion="5.0.0" version="5.0.0"/>
+  </requires>
+  <extension point="xbmc.player.musicviz" library_android="libvisualization.titanx.audio.so"/>
+  <extension point="xbmc.addon.metadata">
+    <platform>android-armv7</platform>
+    <license>GPL-2.0-or-later</license>
+    <summary lang="de_DE">Echte Pegel, Spektrum und Beat für die TiTanX Lab Musik-Add-ons</summary>
+    <summary lang="en_GB">Real levels, spectrum and beat for the TiTanX Lab music add-ons</summary>
+    <description lang="de_DE">Wertet den von Kodi bereits dekodierten Ton aus und gibt Pegel, Spektrum, Bass, Beat und Signalverlauf an die TiTanX Lab Musik-Add-ons auf demselben Gerät weiter. Zeichnet selbst nichts, verändert den Ton nicht und speichert nichts. Die Musik-Add-ons wählen die Erweiterung bei Bedarf selbst aus und stellen danach deine Visualisierung wieder her.</description>
+    <description lang="en_GB">Analyses the audio Kodi has already decoded and passes levels, spectrum, bass, beat and waveform to the TiTanX Lab music add-ons on the same device. Draws nothing itself, does not change the sound and stores nothing. The music add-ons select it when needed and restore your visualisation afterwards.</description>
+    <disclaimer lang="de_DE">Nicht selbst als Visualisierung auswählen, das Bild bliebe schwarz. Kodi lädt immer nur eine Visualisierung, MilkDrop läuft also nicht gleichzeitig.</disclaimer>
+    <disclaimer lang="en_GB">Do not select it as visualisation yourself, the picture would stay black. Kodi loads one visualisation at a time, so MilkDrop does not run in parallel.</disclaimer>
+    <news>6.0.1 - Stereo-Spektrum, Bass- und Beat-Erkennung, Pegel in dBFS, mehrere Add-ons gleichzeitig, sparsamer auf Fire TV.</news>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>
