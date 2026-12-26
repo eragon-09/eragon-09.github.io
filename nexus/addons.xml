@@ -532,6 +532,30 @@ KUDOS:
       </assets>
     </extension>
   </addon>
+  <addon id="plugin.audio.titanx.webradio" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] WEB RADIO" version="6.0.1" provider-name="TiTanX Lab">
+    <requires>
+      <import addon="xbmc.python" version="3.0.1" />
+      <import addon="resource.images.weathericons.coloured" version="0.0.6" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>audio</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+      <summary lang="de_DE">Weltweites Internetradio und Podcasts mit eigenem Hi-Fi-Cockpit</summary>
+      <summary lang="en_GB">Worldwide internet radio and podcasts with its own hi-fi cockpit</summary>
+      <description lang="de_DE">Radiosender aus der Radio-Browser-Datenbank und eigene Streams: fehlertolerante Suche, Favoritengruppen, anpassbares Dashboard, Top 10, Musikwelten, Künstler- und Regionalradio, Live-Titel mit Albumcover, Vollbild-Player, Sleep-Timer, Radiowecker und Aufnahmen. Dazu Podcasts mit Suche, Kategorien, Abonnements, Lieblingsfolgen und Weiterhören.</description>
+      <description lang="en_GB">Stations from the Radio Browser database and your own streams: typo-tolerant search, favourite groups, customisable dashboard, top 10, music worlds, artist and regional radio, live titles with album covers, full-screen player, sleep timer, radio alarm and recordings. Plus podcasts with search, categories, subscriptions, favourite episodes and continue listening.</description>
+      <disclaimer lang="de_DE">Die Verfügbarkeit der Streams und Podcasts liegt bei den Anbietern. Aufnahmen sind nur für den privaten Gebrauch gedacht.</disclaimer>
+      <disclaimer lang="en_GB">Availability of streams and podcasts depends on the publishers. Recordings are intended for private use only.</disclaimer>
+      <platform>all</platform>
+      <license>GPL-2.0-or-later</license>
+      <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+      </assets>
+    </extension>
+  </addon>
   <addon id="plugin.program.autocompletion" name="AutoCompletion for virtual keyboard" version="2.1.3" provider-name="Philipp Temminghoff (phil65), sualfred, xulek, finkleandeinhorn">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
