@@ -618,6 +618,32 @@ KUDOS:
       </assets>
     </extension>
   </addon>
+  <addon id="plugin.audio.titanx.musiccloud" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] Music Cloud" version="6.0.1" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+    <requires>
+      <import addon="xbmc.python" version="3.0.1" />
+      <import addon="visualization.titanx.audio" version="6.0.1" optional="true" />
+      <import addon="visualization.projectm" version="20.0.0" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>audio</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+      <summary lang="de_DE">HearThis.at in einer Glass-HiFi-Oberfläche</summary>
+      <summary lang="en_GB">HearThis.at in a glass hi-fi interface</summary>
+      <description lang="de_DE">Musik, DJ-Sets und Künstler von HearThis.at entdecken und direkt in Kodi hören, auch ohne Konto. Suche mit Vorschlägen, 28 Genres, eigene Favoriten und Playlists. Acht Playeransichten mit analogen VU-Metern, LED-Analyzer und projectM.</description>
+      <description lang="en_GB">Discover music, DJ sets and artists of HearThis.at and listen directly in Kodi, no account needed. Search with suggestions, 28 genres, own favourites and playlists. Eight player views with analogue VU meters, LED analyser and projectM.</description>
+      <disclaimer lang="de_DE">Kein Produkt von HearThis.at.</disclaimer>
+      <disclaimer lang="en_GB">Not a product of HearThis.at.</disclaimer>
+      <platform>all</platform>
+      <license>GPL-2.0-or-later</license>
+      <news>6.0.1: Erste Version / First release</news>
+      <assets>
+        <icon>icon.png</icon>
+        <fanart>fanart.jpg</fanart>
+      </assets>
+    </extension>
+  </addon>
   <addon id="plugin.audio.titanx.webradio" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] WEB RADIO" version="6.0.1" provider-name="TiTanX Lab">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
