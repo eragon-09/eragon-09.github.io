@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.audio.titanx.musiccloud" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] Music Cloud" version="6.0.1" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+<addon id="plugin.audio.titanx.musiccloud" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] Music Cloud" version="6.2.0" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
     <import addon="visualization.titanx.audio" version="6.0.1" optional="true"/>
@@ -18,7 +18,7 @@
     <disclaimer lang="en_GB">Not a product of HearThis.at.</disclaimer>
     <platform>all</platform>
     <license>GPL-2.0-or-later</license>
-    <news>6.0.1: Erste Version / First release</news>
+    <news>6.2.0: TiTanX Cloud-Chrome-Artwork, einheitliche Artwork-Pfade und komprimierte PNGs / TiTanX Cloud Chrome artwork, unified artwork paths and compressed PNGs</news>
     <assets>
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
