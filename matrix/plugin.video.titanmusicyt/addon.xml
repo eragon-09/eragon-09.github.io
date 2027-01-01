@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<addon id="plugin.video.titanmusicyt" name="[COLOR silver]TiTan[/COLOR] Music [COLOR lime]YT[/COLOR]" version="6.0.1" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+<addon id="plugin.video.titanmusicyt" name="[COLOR silver]TiTan[/COLOR] Music [COLOR lime]YT[/COLOR]" version="6.2.0" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
     <import addon="script.module.requests" version="2.31.0" />
@@ -23,6 +23,8 @@ Credits: YouTube-App-Abfrage aus FlimmerBoxYT (TiTanX Lab Team), mit Erlaubnis. 
       <fanart>fanart.jpg</fanart>
       <screenshot />
     </assets>
-    <news>6.0.1 – Eigenständiges TiTan Music YT mit neuem Icon und Fanart, Crystal Glass, Fire-TV-Suche und Titan Start Guide.</news>
+    <news>6.2.0 – TiTanX Chrome Artwork: 30 komprimierte quadratische Motive, einheitliche Artwork-Pfade für Widgets, Bibliothek und Ersatzgrafiken.
+6.1.0 – Widgets für Kodi-Skins; die Oberfläche startet nur noch, wenn das Addon bewusst geöffnet wird.
+6.0.1 – Eigenständiges TiTan Music YT mit neuem Icon und Fanart, Crystal Glass, Fire-TV-Suche und Titan Start Guide.</news>
   </extension>
 </addon>
