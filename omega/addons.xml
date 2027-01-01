@@ -618,7 +618,7 @@ KUDOS:
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.audio.titanx.musiccloud" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] Music Cloud" version="6.0.1" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+  <addon id="plugin.audio.titanx.musiccloud" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] Music Cloud" version="6.2.0" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
       <import addon="visualization.titanx.audio" version="6.0.1" optional="true" />
@@ -637,14 +637,14 @@ KUDOS:
       <disclaimer lang="en_GB">Not a product of HearThis.at.</disclaimer>
       <platform>all</platform>
       <license>GPL-2.0-or-later</license>
-      <news>6.0.1: Erste Version / First release</news>
+      <news>6.2.0: TiTanX Cloud-Chrome-Artwork, einheitliche Artwork-Pfade und komprimierte PNGs / TiTanX Cloud Chrome artwork, unified artwork paths and compressed PNGs</news>
       <assets>
         <icon>icon.png</icon>
         <fanart>fanart.jpg</fanart>
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.audio.titanx.webradio" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] WEB RADIO" version="6.0.1" provider-name="TiTanX Lab">
+  <addon id="plugin.audio.titanx.webradio" name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] WEB RADIO" version="6.2.0" provider-name="TiTanX Lab">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
       <import addon="resource.images.weathericons.coloured" version="0.0.6" optional="true" />
@@ -1357,7 +1357,7 @@ Major Update:
 - Optimierte EPG-Cache-Verarbeitung und schnellere Senderlisten.</news>
     </extension>
   </addon>
-  <addon id="plugin.video.titanmusicyt" name="[COLOR silver]TiTan[/COLOR] Music [COLOR lime]YT[/COLOR]" version="6.0.1" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
+  <addon id="plugin.video.titanmusicyt" name="[COLOR silver]TiTan[/COLOR] Music [COLOR lime]YT[/COLOR]" version="6.2.0" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR]">
     <requires>
       <import addon="xbmc.python" version="3.0.0" />
       <import addon="script.module.requests" version="2.31.0" />
@@ -1381,7 +1381,9 @@ Credits: YouTube-App-Abfrage aus FlimmerBoxYT (TiTanX Lab Team), mit Erlaubnis. 
         <fanart>fanart.jpg</fanart>
         <screenshot />
       </assets>
-      <news>6.0.1 – Eigenständiges TiTan Music YT mit neuem Icon und Fanart, Crystal Glass, Fire-TV-Suche und Titan Start Guide.</news>
+      <news>6.2.0 – TiTanX Chrome Artwork: 30 komprimierte quadratische Motive, einheitliche Artwork-Pfade für Widgets, Bibliothek und Ersatzgrafiken.
+6.1.0 – Widgets für Kodi-Skins; die Oberfläche startet nur noch, wenn das Addon bewusst geöffnet wird.
+6.0.1 – Eigenständiges TiTan Music YT mit neuem Icon und Fanart, Crystal Glass, Fire-TV-Suche und Titan Start Guide.</news>
     </extension>
   </addon>
   <addon id="plugin.video.titansmarttvplus" name="[COLOR orange]TiTan[/COLOR] Smart TV Plus" version="1.6.7" provider-name="[COLOR silver]TiTan[/COLOR][COLOR lime]X[/COLOR] [COLOR dimgray]Lab[/COLOR] Team">
